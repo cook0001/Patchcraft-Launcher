@@ -6,7 +6,18 @@
     <atom:link href="https://launcher.patchcraft.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Releases, packaging updates, and maintainer announcements for PatchCraft Launcher (unofficial Linux launcher for RuneScape &amp; Jagex Accounts).</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>PatchCraft Launcher v2.0.2</title>
+      <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.2</link>
+      <guid isPermaLink="false">release-v2.0.2</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Release</category>
+      <description>Official OSRS Steam Launch: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID 1343370 (Old School RuneScape) instead of 1343400; Runtime &amp;...
+
+- Fixed: Official OSRS Steam Launch: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID 1343370 (Old School RuneScape) instead of 1343400.
+- Changed: Runtime &amp; Packaging: Updated the Electron runtime to 45.4.1 and refreshed website links for the Snap Store and self-hosted package repositories.</description>
+    </item>
     <item>
       <title>Signed Fedora RPM, Arch Pacman &amp; Flatpak Repositories Live</title>
       <link>https://repo.patchcraft.dev/index.html</link>
@@ -275,19 +286,6 @@
 - Added: Steam Shortcuts &amp; Grid Art Registration: Automated registration in Steam's shortcuts.vdf with official high-resolution grid, hero, logo, and cover art.
 - Added: Multi-Account Profile Switcher: Fast switching dock supporting multiple saved Jagex Accounts with active character selection and membership status badges.
 - Added: Mesa Threaded OpenGL: One-click toggle for threaded OpenGL rendering to maximize RS3 NXT frame rates on AMD and Intel Mesa drivers.</description>
-    </item>
-    <item>
-      <title>PatchCraft Launcher v1.1.0</title>
-      <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.1.0</link>
-      <guid isPermaLink="false">release-v1.1.0</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
-      <category>Release</category>
-      <description>Steam Deck &amp; Handheld Support: Full HTML5 Gamepad API controller navigation (bumpers, D-pad, face buttons), 1280×800 touch scaling, and Steam On-Screen Keyboard (OSK) invocation; Integrated Auto-Updater:...
-
-- Added: Steam Deck &amp; Handheld Support: Full HTML5 Gamepad API controller navigation (bumpers, D-pad, face buttons), 1280×800 touch scaling, and Steam On-Screen Keyboard (OSK) invocation.
-- Added: Integrated Auto-Updater: In-app release checking, streaming download progress, and format detection.
-- Added: RuneScape: Dragonwilds Support: Integrated Steam launch protocol (steam://run/1374490) and live Steam RSS patch feeds.
-- Added: RS3 Diagnostic Engine: Automated diagnostic checker verifying graphics drivers, XWayland compatibility, userspace OpenSSL 1.1 compatibility libraries, and audio routing.</description>
     </item>
   </channel>
 </rss>

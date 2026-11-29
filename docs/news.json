@@ -1,12 +1,41 @@
 {
-  "generatedAt": "2026-11-27T21:40:55.629Z",
+  "generatedAt": "2026-11-29T18:03:57.992Z",
   "siteUrl": "https://launcher.patchcraft.dev/",
   "publicRepo": "cook0001/Patchcraft-Launcher",
-  "latestVersion": "2.0.1",
-  "totalCount": 21,
-  "releaseCount": 18,
+  "latestVersion": "2.0.2",
+  "totalCount": 22,
+  "releaseCount": 19,
   "announcementCount": 3,
   "items": [
+    {
+      "id": "release-v2.0.2",
+      "kind": "release",
+      "categoryLabel": "Release",
+      "version": "2.0.2",
+      "title": "PatchCraft Launcher v2.0.2",
+      "dateIso": "2026-11-29",
+      "displayDate": "Nov 29, 2026",
+      "badge": "v2.0.2",
+      "pinned": false,
+      "summary": "Official OSRS Steam Launch: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID 1343370 (Old School RuneScape) instead of 1343400; Runtime &...",
+      "highlightCount": 2,
+      "sections": [
+        {
+          "heading": "Fixed",
+          "bullets": [
+            "**Official OSRS Steam Launch**: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID `1343370` (Old School RuneScape) instead of `1343400`."
+          ]
+        },
+        {
+          "heading": "Changed",
+          "bullets": [
+            "**Runtime & Packaging**: Updated the Electron runtime to `45.4.1` and refreshed website links for the Snap Store and self-hosted package repositories."
+          ]
+        }
+      ],
+      "url": "https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.2",
+      "ctaLabel": "View v2.0.2 on GitHub"
+    },
     {
       "id": "announcement-2026-11-27-rpm-arch-repos-live",
       "kind": "announcement",

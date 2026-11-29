@@ -59,6 +59,12 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="2.0.2" date="2026-11-29" type="stable">
+      <url type="details">https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.2</url>
+      <description>
+        <p>Official OSRS Steam Launch: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID 1343370 (Old School RuneScape) instead of 1343400; Runtime &amp; Packaging: Updated the Electron runtime to 45.4.1 and refreshed website links for the Snap Store and self-hosted package repositories.</p>
+      </description>
+    </release>
     <release version="2.0.1" date="2026-11-27" type="stable">
       <url type="details">https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.1</url>
       <description>

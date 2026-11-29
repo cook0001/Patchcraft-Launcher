@@ -1,5 +1,5 @@
 Name:           patchcraft-launcher
-Version:        2.0.1
+Version:        2.0.2
 Release:        1%{?dist}
 Summary:        Unofficial native Linux launcher for RuneScape & Jagex Accounts
 License:        Proprietary
@@ -114,6 +114,9 @@ install -m 0644 %{SOURCE8} %{buildroot}%{_datadir}/icons/hicolor/16x16/apps/dev.
 %{_datadir}/icons/hicolor/*/apps/dev.patchcraft.Launcher.png
 
 %changelog
+* Sun Nov 29 2026 Daniel Cook <danielcook2016@outlook.com> - 2.0.2-1
+- Release v2.0.2: Official OSRS Steam Launch: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID 1343370 (Old School RuneScape) instead of 1343400; Runtime & Packaging: Updated the Electron runtime to 45.4.1 and refreshed website links for the Snap Store and self-hosted package repositories
+
 * Fri Nov 27 2026 Daniel Cook <danielcook2016@outlook.com> - 2.0.1-1
 - Release v2.0.1: Self-Hosted Flatpak Repository: Added GPG-signed Flatpak repository publishing at https://repo.patchcraft.dev/flatpak/ with bundled OpenSSL 1.1, Java 21, and GTK2 (flatpak install --user https://repo.patchcraft.dev/flatpak/patchcraft.flatpakref); Vector App Icon: Replaced the raster app emblem with a flat-vector Penguin Knight SVG (resources/icon.svg) exported across all package icon sizes; Launcher UI Cleanup: Moved to a neutral dark charcoal palette, separated RS3/OSRS hero artwork from title copy so text never overlaps game banners, moved the Dragonwilds trailer button to the lower-right corner, and simplified status chrome
 
