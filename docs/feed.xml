@@ -6,7 +6,27 @@
     <atom:link href="https://launcher.patchcraft.dev/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Releases, packaging updates, and maintainer announcements for PatchCraft Launcher (unofficial Linux launcher for RuneScape &amp; Jagex Accounts).</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>PatchCraft Launcher v2.0.3</title>
+      <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.3</link>
+      <guid isPermaLink="false">release-v2.0.3</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Release</category>
+      <description>Auto-Updater: Harden non-forced auto-updater, channel detection, and latest.json feed; Dependabot: Add concurrency group to dependabot-automerge workflow; Dependencies: Sync package-lock.json.
+
+- Added: Auto-Updater: Harden non-forced auto-updater, channel detection, and latest.json feed
+- Changed: Dependabot: Add concurrency group to dependabot-automerge workflow
+- Changed: Dependencies: Sync package-lock.json
+- Changed: Dependabot: Ignore oxlint &gt;=1.95.0 due to SIGILL on gh-runner
+- Changed: Chore(deps)(deps-dev): bump vite from 8.3.8 to 8.4.0
+- Changed: Chore(deps)(deps-dev): bump electron from 45.4.1 to 45.5.0
+- Changed: Fix jq argument piping in Dependabot auto-merge workflow
+- Changed: Group Dependabot minor/patch updates and add auto-merge
+- Changed: Add plugins.patchcraft.dev link to launcher navigation
+- Changed: Sync navbar release labels and apply report-worker lockfile update
+- Changed: Add t2oclp.patchcraft.dev link to launcher navigation</description>
+    </item>
     <item>
       <title>PatchCraft Launcher v2.0.2</title>
       <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v2.0.2</link>
@@ -273,19 +293,6 @@
 - Added: Community Resources &amp; Tools Directory: Built-in player tool hub supporting RuneScape 3, Old School RuneScape, and RuneScape: Dragonwilds (including RuneKit, Alt1, PvME, and GE Tracker).
 - Added: Older Linux Hardware &amp; Low-Spec Performance Mode: GPU optimization mode disabling heavy visual blurs and continuous animations, forcing hardware acceleration on older GPUs, and optimizing OSRS memory limits on low-RAM systems.
 - Added: Mesa Compatibility &amp; DRI Fallback: Integrated settings toggles for OpenGL compatibility mode and legacy DRI driver fallbacks.</description>
-    </item>
-    <item>
-      <title>PatchCraft Launcher v1.2.0</title>
-      <link>https://github.com/cook0001/Patchcraft-Launcher/releases/tag/v1.2.0</link>
-      <guid isPermaLink="false">release-v1.2.0</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:00 +0000</pubDate>
-      <category>Release</category>
-      <description>Steam Deck Turnkey Installer: One-line Konsole installation script (deck-install.sh) with rootless execution; Steam Shortcuts &amp; Grid Art Registration: Automated registration in Steam's shortcuts.vdf with...
-
-- Added: Steam Deck Turnkey Installer: One-line Konsole installation script (deck-install.sh) with rootless execution.
-- Added: Steam Shortcuts &amp; Grid Art Registration: Automated registration in Steam's shortcuts.vdf with official high-resolution grid, hero, logo, and cover art.
-- Added: Multi-Account Profile Switcher: Fast switching dock supporting multiple saved Jagex Accounts with active character selection and membership status badges.
-- Added: Mesa Threaded OpenGL: One-click toggle for threaded OpenGL rendering to maximize RS3 NXT frame rates on AMD and Intel Mesa drivers.</description>
     </item>
   </channel>
 </rss>

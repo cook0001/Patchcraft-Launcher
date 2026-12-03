@@ -1,5 +1,5 @@
 Name:           patchcraft-launcher
-Version:        2.0.2
+Version:        2.0.3
 Release:        1%{?dist}
 Summary:        Unofficial native Linux launcher for RuneScape & Jagex Accounts
 License:        Proprietary
@@ -114,6 +114,9 @@ install -m 0644 %{SOURCE8} %{buildroot}%{_datadir}/icons/hicolor/16x16/apps/dev.
 %{_datadir}/icons/hicolor/*/apps/dev.patchcraft.Launcher.png
 
 %changelog
+* Wed Dec 02 2026 Daniel Cook <danielcook2016@outlook.com> - 2.0.3-1
+- Release v2.0.3: Auto-Updater: Harden non-forced auto-updater, channel detection, and latest.json feed; Dependabot: Add concurrency group to dependabot-automerge workflow; Dependencies: Sync package-lock.json
+
 * Sun Nov 29 2026 Daniel Cook <danielcook2016@outlook.com> - 2.0.2-1
 - Release v2.0.2: Official OSRS Steam Launch: Updated the Official Old School RuneScape Steam launch URI, desktop entry, and setup modal to use Steam App ID 1343370 (Old School RuneScape) instead of 1343400; Runtime & Packaging: Updated the Electron runtime to 45.4.1 and refreshed website links for the Snap Store and self-hosted package repositories
 
