@@ -66,7 +66,7 @@ modules:
     sources:
       - type: archive
         url: https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher-2.0.3.tar.gz
-        sha256: 7e268594da80b7fd5ae93262012cb582b091776ab6237d736bb7a2a9a0f1ec3b
+        sha256: 806a1c8974a52a3c78b5c83bf5b3a10fab235162be0ae138ca33011790b6875d
         dest: app-bundle
         only-arches:
           - x86_64

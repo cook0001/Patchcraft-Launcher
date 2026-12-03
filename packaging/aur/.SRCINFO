@@ -27,6 +27,6 @@ pkgbase = patchcraft-launcher-bin
 	conflicts = jagex-launcher
 	replaces = linux-jagex-launcher-bin
 	source = https://github.com/cook0001/Patchcraft-Launcher/releases/download/v2.0.3/patchcraft-launcher_2.0.3_amd64.deb
-	sha256sums = 1bbbdec899bae9518bbb71dd7a4ed35a7e62d2b5ed73fefbbc50e065c16504ff
+	sha256sums = d665b88f1aec8a8daede8b3db92cb126c12e830b29e23ff71609d3fa5d37e69f
 
 pkgname = patchcraft-launcher-bin
